@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: day3-pipeline
+Version: 0.1.0
+Summary: Учебный пакет для обработки открытых данных
+Requires-Python: >=3.10
+Requires-Dist: requests>=2.31
+Requires-Dist: pandas>=2.2
+Requires-Dist: matplotlib>=3.8
+Requires-Dist: pyarrow>=15
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Requires-Dist: ruff>=0.5; extra == "dev"
+Requires-Dist: mypy>=1.10; extra == "dev"
+Requires-Dist: pre-commit>=3.7; extra == "dev"

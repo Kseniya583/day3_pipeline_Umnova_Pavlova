@@ -1,0 +1,22 @@
+﻿[project]
+name = "day3-pipeline"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas",
+    "numpy"
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+cache-dir = ".ruff_cache"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I"]
+ignore = []
+
+[tool.mypy]
+python_version = "3.12"
+warn_return_any = true
+disallow_untyped_defs = true
